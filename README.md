@@ -1,0 +1,2 @@
+# spyder
+beginner friendly code
